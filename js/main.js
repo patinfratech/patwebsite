@@ -10,7 +10,7 @@
   // Leave empty to keep every WhatsApp button off.
   const WHATSAPP_NUMBER = "";
   // Phone number for a Call button in the mobile header. Leave empty for no Call button.
-  const PHONE_NUMBER = "";
+  const PHONE_NUMBER = "+91 96293 98777";
   // -----------------------------------------------------------------------
 
   const root = document.documentElement;
