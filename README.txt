@@ -51,8 +51,8 @@ After changing css/style.css, js/main.js or anything in assets/
 ----------------------------------------------------------------
 On Vercel, browsers reuse these files for up to an hour and may keep using a cached copy for up to a
 day while they check for a newer one. (Pages themselves are always fresh.)
-Every CSS and JS link carries one version key, currently  ?v=4  (css/style.css?v=4, js/main.js?v=4 and
-each css/<page>.css?v=4; raised from v=3 for the blue-green colour pass, 2026-11-27). BUMP IT ON EVERY RELEASE: raise the number by one on every CSS and JS link on
+Every CSS and JS link carries one version key, currently  ?v=5  (css/style.css?v=5, js/main.js?v=5 and
+each css/<page>.css?v=5; raised from v=3 for the blue-green colour pass, 2026-11-27). BUMP IT ON EVERY RELEASE: raise the number by one on every CSS and JS link on
 all six pages at once, so all pages share the same key. New HTML with an old key can be styled by stale
 CSS. Never go back to v=1 (the previous v2 site used it). The favicon keeps its own ?v=1; change it
 only if the icon changes.
